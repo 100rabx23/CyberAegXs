@@ -5,9 +5,7 @@ from google.genai.errors import APIError
 
 UPLOAD_FOLDER = ""
 GEMINI_API_KEY = "" 
-os.makedirs(UPLOAD_FOLDER, exist_ok=True)
-
-..
+os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 try:
     # Ensure client initialization attempted even with a placeholder key
     client = genai.Client(api_key=GEMINI_API_KEY)
